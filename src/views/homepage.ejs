@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Quản lý dự án</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+    <style>
+        .custom-card { border-left: 5px solid #007bff; }
+    </style>
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="jumbotron shadow-sm bg-white">
+            <h1 class="display-4 text-primary">Chào mừng bạn quay lại!</h1>
+            <p class="lead">Hệ thống quản lý dữ liệu người dùng (MongoDB & Express).</p>
+            <hr class="my-4" />
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card custom-card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-muted">Trạng thái hệ thống</h5>
+                            <p class="card-text text-success font-weight-bold">
+                                <i class="fa fa-check-circle"></i> Kết nối MongoDB thành công
+                            </p>
+                            <p class="small text-secondary">
+                                Dữ liệu hiện tại đang được đồng bộ hóa từ Database <code>micinema</code>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <a class="btn btn-primary btn-lg shadow-sm" href="/get-crud" role="button">
+                    <i class="fa fa-list"></i> Quản lý User (CRUD)
+                </a>
+                <a class="btn btn-outline-info btn-lg ml-2" href="/about" role="button">
+                    <i class="fa fa-info-circle"></i> Thông tin dự án
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
